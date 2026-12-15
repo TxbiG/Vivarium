@@ -1,3 +1,4 @@
+[![Build](https://github.com/TxbiG/Vivarium/actions/workflows/build.yml/badge.svg)](https://github.com/TxbiG/Vivarium/actions/workflows/build.yml)
 # Vivarium
 
 Vivarium provides simulated worlds in which agents can observe, act, and be measured. This beta foundation contains a C++17 simulation core, simple fixed-step 2D circle physics, four starter tasks, a Python interface, examples, tests, CI, and an **optional desktop editor powered by [TxbiG/Moss](https://github.com/TxbiG/Moss)**.
